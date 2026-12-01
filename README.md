@@ -11,3 +11,7 @@ Run the tests locally from the repository root:
 addpath("src")
 results = runtests("tests")
 ```
+
+## Calibration service
+
+Set `SIGNALUTILS_API_KEY` to your calibration-service API key before running the tests.
